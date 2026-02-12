@@ -1,7 +1,6 @@
 package com.user.interaction.user_interaction.consumer;
 
 import com.user.interaction.user_interaction.dto.User;
-import com.user.interaction.user_interaction.producer.Producer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.amqp.rabbit.annotation.RabbitListener;
